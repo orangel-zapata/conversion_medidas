@@ -1,0 +1,26 @@
+---------------------------------------------
+Problematica:
+
+"Medidas en centimetros las cuales no an encajado ya que necesitamos metidas en pulagadas"
+
+___________________________________________________
+Algortimo:
+
+1.-Solicitar la pieza en centimetro
+2.-Convertir la medida a pulagadas
+3.-Mostrar la medida convertida
+
+______________________________________________________
+Seudocodigo:
+
+Incio
+    Paso 1: #Solicitar la pieza en centimetro
+    Mostrar mensjae: "Favor indicar la medida de la pieza en centimetros: "
+
+    Paso 2: #Convertir la medida a pulagadas
+    Conventir medidas_en_pulgadas = medidas_centimetros / 2.54
+
+    Paso 3: #Mostrar la medida convertida
+    Mostrar mensjae: "La medida en puladas de la pieza ingresadas son ", medidas_en_pulgadas
+Fin.
+__________________________________________________________
